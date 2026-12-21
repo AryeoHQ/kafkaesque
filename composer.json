@@ -31,7 +31,7 @@
         "ext-rdkafka": "*",
         "aryeo/avro-php": "1.1.0",
         "illuminate/contracts": "^12.0||^13.0",
-        "mateusjunges/laravel-kafka": "^2.3",
+        "mateusjunges/laravel-kafka": "^3.0",
         "spatie/laravel-data": "^4.15",
         "spatie/laravel-package-tools": "^1.16"
     },
